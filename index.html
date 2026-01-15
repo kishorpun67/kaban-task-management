@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>Kaban Task Management System</h2>
+            <p>Drag and drop tasks between columns to manage your workflow
+            </p>
+        </div>
+        <div class="instruction">
+            <div class="instruction-container">
+                <h2> How to use this board?</h2>
+                <ul>
+                    <li><strong>Add new tasks</strong> using the input field above
+                    </li>
+                    <li><strong>Drag tasks</strong> between columns (To Do → In Progress → Done)
+                    </li>
+                    <li><strong>Drop tasks</strong> on a column to move them
+                    <li><strong>Double click</strong> on title and description to edit
+
+                    </li>
+                    <li>Tasks will be automatically saved in your browser's local storage
+                    </li>
+                </ul>
+            </div>
+            <div class="input-task">
+                <div class="input-box">
+                    <input type="text" id="task" placeholder="Enter Task">
+                </div>
+                <div class="input-description">
+                    <textarea name="" id="message"></textarea>
+                </div>
+                <div class="select-priority">
+                    <select name="priority" id="priority">
+                        <option value="low">Low Priority</option>
+                        <option value="medium">Medium Priority</option>
+                        <option value="high">High Priority</option>
+                    </select>
+                </div>
+                <div class="add-task-btn">
+                    <button id="add-task">Add Task</button> 
+                </div>
+            </div>
+        </div>
+        <div class="board">
+            <div class="cloumn todo">
+                <div class="col header">
+                    <h3>                        
+                        <i class="fas fa-clipboard-list"></i> Todo 
+                    </h3>
+                    <h6 id="todo-count"></h6>
+                </div>
+                <hr>
+                <div class="append-todo-task list-tasks" data-status="todo">
+                        
+                    
+                </div>
+            </div>
+            <div class="cloumn in-progress">
+                <div class="col header">
+                    <h3>                        
+                        <i class="fas fa-spinner"></i> In Progess
+                    </h3>
+                    <h6 id="progress-count"></h6>
+                </div>
+                <hr>
+                <div class="append-progress-task list-tasks" data-status="inprogress">
+                   
+                </div>
+            </div>
+            <div class="cloumn done">
+                <div class="col header">
+                    <h3>                        
+                        <i class="fas fa-check-circle"></i> Done
+                    </h3>
+                    <h6 id="done-count"></h6>
+                </div>
+                <hr>
+                <div class="append-done-task list-tasks" data-status="done">
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+    
+<script src="./index.js"></script>
+</body>
+</html>
